@@ -23,6 +23,15 @@ Welcome to the MW-wordpress wiki!
 * Tên các hàm không phân biệt chữ hoa chữ thường # Tên biến đều cần phân biệt hoa & thường.
 * // Ghi chú dòng đơn ; /* nhiều dòng */ .
 ### 3.PHP Variables
+* Khai báo biến bắt đầu bằng `$` = tên biến , example $x = 5 ; nếu là văn bàn đặt nó trong dấu ngoặc kép . `Coi   biến là nơi storing data `
+   * Rules for PHP varibales: 
+     * Một biến bắt đầu bằng `$` theo sau là tên của biến  ; Biến phải bắt đầu bằng một chữ cái + ( gạch dưới )  không được bằng só ; tên biến chỉ được chứa các ký tư và só ; Phân biệt hoa và thường.
+* Output Variables: 
+   * Câu lệnh PHP `echo` thường được sử dụng để xuất dữ liệu ra màn hình.
+```
+ $txt = "W3Schools.com";
+ echo "I love $txt!";
+```
 
 
 ***
