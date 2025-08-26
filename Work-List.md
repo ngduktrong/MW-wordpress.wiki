@@ -29,10 +29,24 @@ Welcome to the MW-wordpress wiki!
 * Output Variables: 
    * Câu lệnh PHP `echo` thường được sử dụng để xuất dữ liệu ra màn hình.
 ```
- $txt = "W3Schools.com";
- echo "I love $txt!";
+     $txt = "W3Schools.com";
+     echo "I love $txt!";
 ```
-
+   * PHP không có lệnh để khai báo biến và các kiểu dữ liệu phụ thuộc vào giá trị của biến.
+```$x = 5;      // $x is an integer
+$y = "John"; // $y is a string
+echo $x;
+echo $y;
+```
+   * Kiểm tra loại kiểu của biến, giá trị  sữ dụng hàm `var_dump()`
+```
+   var_dump(5);
+   var_dump("John");
+   var_dump(3.14);
+   var_dump(true);
+   var_dump([2, 3, 56]);
+   var_dump(NULL);
+```
 
 ***
 # 2nd Sprint Meeting on 26 August 2025
