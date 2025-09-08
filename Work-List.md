@@ -111,7 +111,36 @@ Lưu ý :
 Có sự khác biệt lớn giữa dấu ngoặc đơn và dấu ngoặc kép trong PHP
 Dấu ngoặc kép xử lý ký tự đặc biệt , dấu ngoặc đơn thì không. 
 ```
-
+* Chiều dài chuỗi : Hàm `strlen()` trả về độ dài của một chuỗi.
+```
+echo strlen("Phenikaa university");
+```
+* Số lượng từ : Hàm ` str_word_count` đếm só từ trong một chuỗi.
+* Tim kiếm văn bản trong một chuỗi : Hàm `strpos()` tìm kiếm một văn bản cụ thể trong một chuỗi. Nếu tìm thấy kết quả khớp , hàm sẽ trả về vị trí tự khớp đầu tiên. Nếu không tìm thấy, hàm sẽ trả về FALSE.
+```
+echo strpos(" Hello world!", "word");
+```
+* Chữ in hoa : Hàm `strtoupper()` trả về một chuỗi chữ in hoa.
+* Chữ in thường : Hàm `strtolower()` trả về một chuỗi chữ thường.
+* Thay thế chuỗi : Hàm `str_replace()` thay thế một số ký tự bằng một số ký tự khác trong chuỗi.
+```
+$x = "Hello World!";
+echo str_replace("World", "Dolly", $x);
+```
+* Đảo ngược một chuỗi: Hàm `strrev()` đảo ngược một chuỗi.
+* Xóa khoảng trắng : Hàm `trim()` sẽ xóa bất kỳ khoảng trắng nào ở đầu hoặc cuối.
+* Chuyển đổi chuỗi thành mảng: Hàm `explode()` chia một chuỗi thành một mảng . Tham số đầu tiên của hàm biểu thị " dấu phân cách". " Dấu phân cách " chỉ định vị trí chia chuỗi
+VD : Chia chuỗi thành một mảng. Sử dụng ký tự khoảng trắng làm dấu phân cách.
+```
+$x = "Hello World!";
+$y = explode(" ", $x);
+//Use the print_r() function to display the result:
+print_r($y);
+/*
+Result:
+Array ( [0] => Hello [1] => World! )
+*
+```
 ***
 # 2nd Sprint Meeting on 26 August 2025
 
