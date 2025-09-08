@@ -47,6 +47,70 @@ echo $y;
    var_dump([2, 3, 56]);
    var_dump(NULL);
 ```
+### 4. Câu lệnh echo và print của PHP 
+Cả hia câu lệnh `echo` và `print` đều được sử dụng để xuất dữ liểu ra màn hình 
+* Sự khác nhau : 
+  * `echo` không có giá trị trả về , có thể lấy nhiều tham số , nhanh hơn print.
+  *  `print` trả về giá trị 1 nên sử dụng trong các biểu thức ; có thể lấy một đối số.
+* Sử dụng dấu ngoặc đơn & ngoặc kép : 
+   * Khi sử dụng dấu ngoặc kép , các  biến có thể được chèn vào chuỗi : 
+```
+$txt1 = "Learn PHP";
+$txt2 = "W3Schools.com";
+
+print "<h2>$txt1</h2>";
+print "<p>Study PHP at $txt2</p>";
+```
+  * Khi sử dụng dấu ngoặc đơn , các biến phải được chèn bằng toán tử `.`.
+```
+$txt1 = "Learn PHP";
+$txt2 = "W3Schools.com";
+
+print '<h2>' . $txt1 . '</h2>';
+print '<p>Study PHP at ' . $txt2 . '</p>';
+```
+### 5. Các kiểu dữ liệu trong PHP 
+PHP hỗ trợ các kiểu dữ liệu sau : String
+Integer
+Float (floating point numbers - also called double)
+Boolean
+Array
+Object
+NULL
+Resource
+* Lấy kiểu dữ liệu : Hàm `var_dump()` trả về kiểu dữ liệu và giá trị:
+```
+$x = 5;
+var_dump($x);
+
+```
+* Đối tượng PHP 
+   * Lớp và đối tượng lầ hai khía cạnh chinh của lập trình hướng đối tượng.
+   * Lớp là khuôn mẫu cho các đối tượng và đối tượng là một thể hiện của một lớp.
+   * Khi các đối tượng riêng lẻ được tạo ra , chúng sẽ kế thừa tất cả cấc thuộc tinh và hành vi từ lớp , nhưng mỗi đói tượng sẽ có các giá trị khác nhau cho các thuộc tính.
+```
+class Car {
+  public $color;
+  public $model;
+  public function __construct($color, $model) {
+    $this->color = $color;
+    $this->model = $model;
+  }
+  public function message() {
+    return "My car is a " . $this->color . " " . $this->model . "!";
+  }
+}
+
+$myCar = new Car("red", "Volvo");
+var_dump($myCar);
+```
+### 6. Chuỗi trong PHP 
+Chuõi trong PHP được bao quanh bởi dấu ngoặc kép hoặc đơn.
+```
+Lưu ý :
+Có sự khác biệt lớn giữa dấu ngoặc đơn và dấu ngoặc kép trong PHP
+Dấu ngoặc kép xử lý ký tự đặc biệt , dấu ngoặc đơn thì không. 
+```
 
 ***
 # 2nd Sprint Meeting on 26 August 2025
