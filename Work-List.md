@@ -140,7 +140,48 @@ print_r($y);
 Result:
 Array ( [0] => Hello [1] => World! )
 *
-```
+## Ký tự thoát trong PHP
+
+Trong PHP, một số **ký tự đặc biệt** cần được viết dưới dạng *escape sequences* để hiển thị chính xác hoặc điều khiển định dạng chuỗi.
+
+---
+
+### 🔹 Danh sách ký tự thoát
+
+| Ký tự   | Ý nghĩa                                                                 |
+|---------|-------------------------------------------------------------------------|
+| `\'`    | Hiển thị dấu nháy đơn `'` trong chuỗi được bao bởi nháy đơn.            |
+| `\"`    | Hiển thị dấu nháy kép `"` trong chuỗi được bao bởi nháy kép.            |
+| `\$`    | Hiển thị ký hiệu `$` thay vì để PHP hiểu đây là biến.                   |
+| `\n`    | Xuống dòng (New Line).                                                  |
+| `\r`    | Carriage return (đưa con trỏ về đầu dòng).                              |
+| `\t`    | Tab ngang.                                                              |
+| `\f`    | Form feed (ít dùng, chủ yếu điều khiển máy in).                         |
+| `\ooo`  | Ký tự theo giá trị bát phân (octal).                                    |
+| `\xhh`  | Ký tự theo giá trị hệ thập lục phân (hexadecimal).                      |
+
+---
+
+### 🔹 Ví dụ minh họa
+
+```php
+<?php
+echo "Xin chào\nPHP";
+// Kết quả:
+// Xin chào
+// PHP
+
+echo "Giá là 100\$";
+// Kết quả: Giá là 100$
+
+### Câu lệnh IF ELSE 
+```Trong PHP chúng ta có các câu lệnh điều kiện sau:
+
+if câu lệnh - thực thi một số mã nếu một điều kiện là đúng
+[if...else](https://www.w3schools.com/php/php_if_else_if.asp)câu lệnh - thực thi một số mã nếu điều kiện là đúng và một mã khác nếu điều kiện đó là sai
+[if...elseif...else](https://www.w3schools.com/php/php_if_else_if.asp)câu lệnh - thực thi các mã khác nhau cho hơn hai điều kiện
+[switch](https://www.w3schools.com/php/php_switch.asp)câu lệnh - chọn một trong nhiều khối mã để thực thi```
+
 ***
 # 2nd Sprint Meeting on 26 August 2025
 
