@@ -218,3 +218,24 @@ switch (expression) {
 
 
 ***
+
+
+```
+
+### user story 5 : Route : What it is ? =>  Route là định tuyến Mapping giữa URL cụ thể và hành động xử lý trong ứng dụng. Khi người dùng truy cập một URL (ví dụ: GET /welcome), Laravel sẽ kiểm tra các route đã được định nghĩa để xác định logic hoặc view sẽ được khởi chạy.
+
+   ```php
+   Tiếp nhận yêu cầu HTTP từ clinet, xác nhận hành động xử lý .
+   ```
+
+
+### user story 6 : Controller
+
+* What it is : Controller là các lớp ( class ) chịu trách nhiệm ; nhận giữ liệu từ route , tương tắc với model rồi trả về repo .
+   ```php
+   Xử lý logic, thao tác với model, quyết định view hoặc response
+   ```
+
+### user story 7 : View 
+
+* What it is ? Là các template nằm trong res/views , dùng hiển thị nội dung hiểu là font . Tách biệt lớp xử lý controller , vv . 
