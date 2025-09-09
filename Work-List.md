@@ -105,25 +105,31 @@ $myCar = new Car("red", "Volvo");
 var_dump($myCar);
 ```
 ### 6. Chuỗi trong PHP 
-Chuõi trong PHP được bao quanh bởi dấu ngoặc kép hoặc đơn.
-```
-Lưu ý :
-Có sự khác biệt lớn giữa dấu ngoặc đơn và dấu ngoặc kép trong PHP
-Dấu ngoặc kép xử lý ký tự đặc biệt , dấu ngoặc đơn thì không. 
-```
-* Chiều dài chuỗi : Hàm `strlen()` trả về độ dài của một chuỗi.
-```
-echo strlen("Phenikaa university");
-```
+
+Chuỗi trong PHP được bao quanh bởi **dấu ngoặc kép** hoặc **dấu ngoặc đơn**.
+
+>
+***
+ 🔹 **Lưu ý:**  
+> - Dấu ngoặc kép xử lý ký tự đặc biệt.  
+> - Dấu ngoặc đơn thì không.  
+
+---
+
+#### 📌 Một số hàm xử lý chuỗi trong PHP
+
+- **Chiều dài chuỗi**: Hàm `strlen()` trả về độ dài của một chuỗi.
+  ```php
+  echo strlen("Phenikaa University");
+
 * Số lượng từ : Hàm ` str_word_count` đếm só từ trong một chuỗi.
 * Tim kiếm văn bản trong một chuỗi : Hàm `strpos()` tìm kiếm một văn bản cụ thể trong một chuỗi. Nếu tìm thấy kết quả khớp , hàm sẽ trả về vị trí tự khớp đầu tiên. Nếu không tìm thấy, hàm sẽ trả về FALSE.
-```
-echo strpos(" Hello world!", "word");
-```
+  ```php
+  echo strpos(" Hello world!", "word");
 * Chữ in hoa : Hàm `strtoupper()` trả về một chuỗi chữ in hoa.
 * Chữ in thường : Hàm `strtolower()` trả về một chuỗi chữ thường.
 * Thay thế chuỗi : Hàm `str_replace()` thay thế một số ký tự bằng một số ký tự khác trong chuỗi.
-```
+
 $x = "Hello World!";
 echo str_replace("World", "Dolly", $x);
 ```
@@ -174,7 +180,7 @@ echo "Xin chào\nPHP";
 echo "Giá là 100\$";
 // Kết quả: Giá là 100$
 
-### Câu lệnh IF ELSE 
+### 7. Câu lệnh IF ELSE
 ```Trong PHP chúng ta có các câu lệnh điều kiện sau:
 
 if câu lệnh - thực thi một số mã nếu một điều kiện là đúng
@@ -182,6 +188,31 @@ if câu lệnh - thực thi một số mã nếu một điều kiện là đúng
 [if...elseif...else](https://www.w3schools.com/php/php_if_else_if.asp)câu lệnh - thực thi các mã khác nhau cho hơn hai điều kiện
 [switch](https://www.w3schools.com/php/php_switch.asp)câu lệnh - chọn một trong nhiều khối mã để thực thi```
 
+
+### 8. Câu lệnh switch PHP 
+Sử dụng `switch` câu lệnh để chọn một trong nhiều khối mã sẽ được thực thi.
+* Syntax: 
+```
+switch (expression) {
+  case label1:
+    //code block
+    break;
+  case label2:
+    //code block;
+    break;
+  case label3:
+    //code block
+    break;
+  default:
+    //code block
+}
+```
+*Cách hoạt động : 
+ * Biểu thức được đánh giá một lần
+ * Giá trị của biểu thức được so sánh với giá trị của từng trường hợp
+ * Nếu có sự khớp, khối mã liên quan sẽ được thực thi
+ * Từ [break](https://www.w3schools.com/php/keyword_break.asp)khóa thoát ra khỏi khối chuyển đổi
+ * Khối [default](https://www.w3schools.com/php/keyword_default.asp)mã được thực thi nếu không có sự khớp
 ***
 # 2nd Sprint Meeting on 26 August 2025
 
