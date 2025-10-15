@@ -256,3 +256,19 @@ switch ($ngay) {
 - Dễ học và sử dụng, phù hợp cho cả người mới bắt đầu.
 - Hỗ trợ cộng đồng lớn và nhiều gói mở rộng giúp phát triển ứng dụng nhanh chóng.
 - Ứng dụng Laravel có khả năng mở rộng tốt và bảo mật cao, giúp bảo vệ ứng dụng khỏi các truy cập trái phép.
+### Cấu trúc mã nguồn Laravel
+laravel_project/
+
+| Thư mục       | Mô tả                                                                 |
+|----------------|----------------------------------------------------------------------|
+| `app/`         | Chứa mã nguồn chính (Models, Controllers, Middleware, ...)           |
+| `bootstrap/`   | Khởi tạo framework                                                   |
+| `config/`      | Các file cấu hình                                                    |
+| `database/`    | Migration, Seeder, Factory                                           |
+| `public/`      | Tài nguyên công khai (index.php, CSS, JS)                            |
+| `resources/`   | View (Blade), file ngôn ngữ, asset gốc                               |
+| `routes/`      | Định nghĩa các tuyến đường (web.php, api.php)                        |
+| `storage/`     | Log, cache, file upload                                              |
+| `tests/`       | Mã kiểm thử                                                          |
+| `vendor/`      | Thư viện cài qua Composer                                            |
+
