@@ -179,63 +179,57 @@ echo "Xin chào\nPHP";
 
 echo "Giá là 100\$";
 // Kết quả: Giá là 100$
-
-### 7. Câu lệnh IF ELSE
-```Trong PHP chúng ta có các câu lệnh điều kiện sau:
-
-if câu lệnh - thực thi một số mã nếu một điều kiện là đúng
-[if...else](https://www.w3schools.com/php/php_if_else_if.asp)câu lệnh - thực thi một số mã nếu điều kiện là đúng và một mã khác nếu điều kiện đó là sai
-[if...elseif...else](https://www.w3schools.com/php/php_if_else_if.asp)câu lệnh - thực thi các mã khác nhau cho hơn hai điều kiện
-[switch](https://www.w3schools.com/php/php_switch.asp)câu lệnh - chọn một trong nhiều khối mã để thực thi```
-
-
-### 8. Câu lệnh switch PHP 
-Sử dụng `switch` câu lệnh để chọn một trong nhiều khối mã sẽ được thực thi.
-* Syntax: 
 ```
-switch (expression) {
-  case label1:
-    //code block
-    break;
-  case label2:
-    //code block;
-    break;
-  case label3:
-    //code block
-    break;
-  default:
-    //code block
+### Vòng lặp
+- Vòng lặp trong PHP cho phép thực thi mã nhiều lần, với các loại như for, while, và foreach.
+
+```php
+// while
+$i = 1;
+while ($i < 6) {
+  echo $i;
+  $i++;
 }
+// do while
+$i = 1;
+
+do {
+  echo $i;
+  $i++;
+} while ($i < 6);
+// for
+for ($x = 0; $x <= 10; $x++) {
+  echo "The number is: $x <br>";
+}
+//foreach
+$colors = array("skybluue", "green", "blue");
+
+foreach ($colors as $x) {
+  echo "$x <br>";
+}
+
 ```
-*Cách hoạt động : 
- * Biểu thức được đánh giá một lần
- * Giá trị của biểu thức được so sánh với giá trị của từng trường hợp
- * Nếu có sự khớp, khối mã liên quan sẽ được thực thi
- * Từ [break](https://www.w3schools.com/php/keyword_break.asp)khóa thoát ra khỏi khối chuyển đổi
- * Khối [default](https://www.w3schools.com/php/keyword_default.asp)mã được thực thi nếu không có sự khớp
-***
-# 2nd Sprint Meeting on 26 August 2025
 
+### PHP trong phát triển wed
+- PHP là ngôn ngữ lập trình phía máy chủ, cho phép tạo trang wed hoạt động bằng cách xử lý mã trên máy chủ.
+- Được sử dụng rộng rãi trên nhiều trang web lớn như Facebook và WordPress.
+- PHP tích hợp tốt với MySQL, PostgreSQL và SQLite, hỗ trợ xây dựng ứng dụng dựa trên dữ liệu.
+- Là nền tảng cho nhiều ứng dụng webvà các framework như Laravel.
 
 ***
 
+# User story 2 
 
-```
-
-### user story 5 : Route : What it is ? =>  Route là định tuyến Mapping giữa URL cụ thể và hành động xử lý trong ứng dụng. Khi người dùng truy cập một URL (ví dụ: GET /welcome), Laravel sẽ kiểm tra các route đã được định nghĩa để xác định logic hoặc view sẽ được khởi chạy.
-
-   ```php
-   Tiếp nhận yêu cầu HTTP từ clinet, xác nhận hành động xử lý .
-   ```
-
-
-### user story 6 : Controller
-
-* What it is : Controller là các lớp ( class ) chịu trách nhiệm ; nhận giữ liệu từ route , tương tắc với model rồi trả về repo .
-   ```php
-   Xử lý logic, thao tác với model, quyết định view hoặc response
-   ```
-
-### user story 7 : View 
-
-* What it is ? Là các template nằm trong res/views , dùng hiển thị nội dung hiểu là font . Tách biệt lớp xử lý controller , vv . 
+***
+## Lavarel
+### Giới thiệu về Lavarel
+- Laravel là một framework phổ biến cho phát triển web, dựa trên Symfony, giúp tổ chức mã nguồn theo mô hình MVC.
+- MVC giúp tách biệt dữ liệu, logic và giao diện người dùng, làm cho mã nguồn dễ quản lý và tái sử dụng.
+### Các tính năng nổi bật của Laravel
+- Eloquent ORM: Cung cấp khả năng kết nối cơ sở dữ liệu dễ dàng thông qua Object Relational Mapping.
+- Blade Templating Engine: Giúp tạo ra các trang web động một cách đơn giản và dễ hiểu.
+- Bảo mật: Laravel có các tính năng bảo mật tích hợp như mã hóa mật khẩu và ngăn chặn các cuộc tấn công XSS, SQL injection.
+### Lợi ích của Lavarel
+- Dễ học và sử dụng, phù hợp cho cả người mới bắt đầu.
+- Hỗ trợ cộng đồng lớn và nhiều gói mở rộng giúp phát triển ứng dụng nhanh chóng.
+- Ứng dụng Laravel có khả năng mở rộng tốt và bảo mật cao, giúp bảo vệ ứng dụng khỏi các truy cập trái phép.
