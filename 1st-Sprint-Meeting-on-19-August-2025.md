@@ -180,6 +180,7 @@ echo "Xin chào\nPHP";
 echo "Giá là 100\$";
 // Kết quả: Giá là 100$
 ```
+### 7. Cấu trúc điều khiển
 ### Vòng lặp
 - Vòng lặp trong PHP cho phép thực thi mã nhiều lần, với các loại như for, while, và foreach.
 
@@ -208,6 +209,28 @@ foreach ($colors as $x) {
   echo "$x <br>";
 }
 
+```
+### If-else
+```php
+if ($tuoi >= 18) {
+    echo "Đủ tuổi.";
+} else {
+    echo "Chưa đủ tuổi.";
+}
+```
+### Switch case
+```php
+$ngay = "Thứ 2";
+switch ($ngay) {
+    case "Thứ 2":
+        echo "Đầu tuần!";
+        break;
+    case "Thứ 6":
+        echo "Sắp cuối tuần!";
+        break;
+    default:
+        echo "Ngày bình thường.";
+}
 ```
 
 ### PHP trong phát triển wed
