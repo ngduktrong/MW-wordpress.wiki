@@ -2,7 +2,7 @@ Welcome to the MW-wordpress wiki!
 
 ***
 # 1st Sprint Meeting on 19 August 2025
-## USER STORY 1- NDT
+## USER STORY 1
 ### 1.Introduction PHP
 * What is PHP ? 
   * ``PHP`` là từ viết tắt của "PHP: Hypertext Preprocessor"
