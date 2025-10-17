@@ -170,9 +170,94 @@ public function destroy($id)
 ```
 ### Giao diện quản lý người dùng đầy đủ chức năng CRUD : 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/aa1d956d-65f7-4f7d-bd3c-b41c0079b27d" alt="Giao diện CRUD
+  <img src="https://github.com/user-attachments/assets/aa1d956d-65f7-4f7d-bd3c-b41c0079b27d">
 
 
 ***
 
-# User Story 12 : Authecation Thẩm định 
+# User Story 12 : Authecation (Thẩm định )
+## Thẩm định người 
+### 1. Định nghĩa  
+Thẩm định người dùng (Authentication) là quá trình xác minh danh tính người dùng nhằm đảm bảo chỉ những người hợp lệ (đã đăng ký và có tài khoản trong hệ thống) mới có thể truy cập.
+Sau khi xác thực, hệ thống tiếp tục thực hiện phân quyền truy cập (Authorization) — kiểm tra loại tài khoản (admin/user) để xác định người dùng có được phép thực hiện một hành động cụ thể hay không.
+
+Trong hệ thống quản lý rạp chiếu phim, cơ chế này giúp:
+ - Bảo vệ khu vực quản trị khỏi truy cập trái phép.
+ - Chỉ Admin được phép quản lý người dùng, phim, phòng chiếu, doanh thu.
+ - User (Khách hàng) chỉ được phép đặt vé, xem lịch sử giao dịch, cập nhật thông tin cá nhân.
+### 2.Cách sử dụng trong Laravel 
+Laravel cung cấp hệ thống Authentication & Middleware giúp kiểm soát quyền truy cập.
+Cụ thể:
+ - Auth Facade (Auth::user()): xác định người dùng hiện tại.
+- Middleware: dùng để lọc request dựa theo loại tài khoản.
+- Session: lưu thông tin người dùng sau khi đăng nhập thành công.
+Hệ thống này sử dụng middleware CheckAdmin để đảm bảo chỉ tài khoản admin mới có thể truy cập trang quản trị.
+### 3. Code minh họa
+- Middleware : CheckAdmin.php
+```php
+<?php
+
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
+
+class CheckAdmin
+{
+    /**
+     * Xác thực người dùng có quyền admin không.
+     */
+    public function handle(Request $request, Closure $next)
+    {
+        $user = Auth::user();
+
+        // Kiểm tra người dùng đăng nhập và có vai trò admin
+        if (!$user || $user->VaiTro !== 'admin') {
+            return redirect('/home')->with('error', 'Bạn không có quyền truy cập trang quản trị!');
+        }
+
+        return $next($request);
+    }
+}
+
+```
+### 4. Tích hợp Middleware vào hệ thống
+🔹 Bước 1: Đăng ký Middleware
+Trong file app/Http/Kernel.php:
+```php
+protected $routeMiddleware = [
+    // ...
+    'check.admin' => \App\Http\Middleware\CheckAdmin::class,
+];
+```
+🔹 Bước 2: Áp dụng Middleware cho các route quản trị
+```php
+use App\Http\Controllers\AdminController;
+use App\Http\Controllers\NguoiDungController;
+
+Route::middleware(['auth', 'check.admin'])->group(function () {
+    Route::get('/admin/dashboard', [AdminController::class, 'index'])->name('admin.dashboard');
+    Route::get('/admin/nguoidung', [NguoiDungController::class, 'adminIndex'])->name('admin.nguoidung.index');
+});
+```
+🔹 Bước 3: Cơ chế hoạt động
+```
+Người dùng đăng nhập qua form → xác thực thông tin từ bảng TaiKhoan.
+Nếu hợp lệ → Laravel lưu thông tin vào session.
+Khi truy cập /admin/... → Middleware CheckAdmin kiểm tra LoaiTaiKhoan.
+Nếu không phải admin → hệ thống tự động chuyển hướng về /home và hiển thị thông báo lỗi.
+```
+### 5. Màn hình kiểm thử 
+🔸 Giao diện đăng nhập
+<img width="454" height="462" alt="image" src="https://github.com/user-attachments/assets/319979f0-535a-466e-a14e-078664d918fc" />
+🔸 Màn hình quản trị ( Admin ) 
+Khi đăng nhập bằng tài khoản admin : 
+- Hiển thị menu quản trị
+- Giao diện sử dụng Blade template, truy suất dữ từ controller.
+🔸 Màn hình khách hàng ( user ) 
+Khi đăng nhặp bằng tài khoản user
+- Hiển thi màn hình dashboard của khách hàng.
+- Giao diện sử dụng Blade template, truy suất dữ từ controller.
+
+
