@@ -1,7 +1,7 @@
 Welcome to the MW-wordpress wiki!
 
 ***
-# 1st Sprint Meeting on 19 August 2025
+# 1,2 st Sprint Meeting on 19 August 2025
 ## USER STORY 1
 ### 1.Introduction PHP
 * What is PHP ? 
