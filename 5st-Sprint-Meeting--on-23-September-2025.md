@@ -250,11 +250,14 @@ Nếu không phải admin → hệ thống tự động chuyển hướng về /
 ```
 ### 5. Màn hình kiểm thử 
 🔸 Giao diện đăng nhập
+
 <img width="454" height="462" alt="image" src="https://github.com/user-attachments/assets/319979f0-535a-466e-a14e-078664d918fc" />
+
 🔸 Màn hình quản trị ( Admin ) 
 Khi đăng nhập bằng tài khoản admin : 
 - Hiển thị menu quản trị
 - Giao diện sử dụng Blade template, truy suất dữ từ controller.
+
 🔸 Màn hình khách hàng ( user ) 
 Khi đăng nhặp bằng tài khoản user
 - Hiển thi màn hình dashboard của khách hàng.
