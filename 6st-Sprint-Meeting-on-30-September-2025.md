@@ -27,7 +27,10 @@ Bước 1: Tạo dịch vụ MySQL trên Aiven
 Bước 2: Lấy thông tin kết nối
 
 Sau khi tạo xong, vào tab “Overview” của service để sao chép các thông số:HOST ; Port ; User ; Password ; Database
-<img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/c283e660-380c-4494-8dda-afff2ba6e1ff" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c283e660-380c-4494-8dda-afff2ba6e1ff" alt="Aiven Overview" width="80%">
+</p>
+
 
 Bước 3 : Cập nhập cấu hình trong Laravel ( .env) 
 ```
@@ -40,7 +43,10 @@ DB_PASSWORD=AVNS_MMTMKc8aHX3yAdu7e1r
 DB_SSL_CA=ssl/aiven-ca.pem
 DB_SSL_VERIFY_SERVER_CERT=false
 ```
-<img width="1917" height="1027" alt="image" src="https://github.com/user-attachments/assets/5d1da9b7-0d44-4df3-b3b5-07a309bc51fa" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5d1da9b7-0d44-4df3-b3b5-07a309bc51fa" width="80%">
+</p>
+
 
 **Lưu ý : Không conmit file .env lên GitHub để bảo mật thông tin **
 
@@ -65,8 +71,10 @@ Nếu gặp lỗi SSL, thêm vào file .env:`DB_SSL_MODE=require`
 ----------------------------------------------------------
 ```
 ### 5. Truy xuất dữ liệu Database từ terminal khi kết nối thành công 
-<img width="533" height="599" alt="image" src="https://github.com/user-attachments/assets/b03a6f7c-8b40-45a2-bcbd-86283c9df2cf" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b03a6f7c-8b40-45a2-bcbd-86283c9df2cf" width="80%">
+</p>
 
 ### 6. Kết luận
 Việc sử dụng Aiven MySQL mang lại cho dự án Hệ thống quản lý rạp chiếu phim nhiều lợi ích vượt trội:
